@@ -14,8 +14,99 @@ export interface Car {
 }
 
 export const cars: Car[] = [
-   {
+  {
     id: 1,
+    marca: "Honda  ",
+    modelo: "Ridgeline RTL ",
+    año: 2020,
+    precio: "$11.990.000",
+    kilometraje: "100 MIL kilómetros",
+    estado: "Se va andando",
+    airbag: "Activo airbag",
+    descripcion: "Seguro pagó 23 millones.",
+    nuevo: true,
+    imagenes: ["/132.jpg", "/133.jpg", "/134.jpg", "/135.jpg", "/46.jpg"]
+  },
+{
+    id: 2,
+    marca: "Suzuki ",
+    modelo: "Baleno ",
+    año: 2025,
+    precio: "$7.990.000",
+    kilometraje: "18 mil kilómetros",
+    estado: "Se va andando",
+    airbag: "No activo airbag",
+    descripcion: "Seguro pagó 14 millones.",
+    nuevo: true,
+    imagenes: ["/150.jpg", "/68.jpg", "/4.jpg", "/5.jpg", "/125.jpg"]
+  },
+  {
+    id: 3,
+    marca: "Chery ",
+    modelo: "Tiggo 8",
+    año: 2022,
+    precio: "$7.990.000",
+    kilometraje: "60 mil kilómetros",
+    estado: "Se va andando",
+    airbag: "No activo airbag",
+    descripcion: "Seguro pagó 14 millones.",
+    nuevo: true,
+    imagenes: ["/63.jpg", "/69.jpg", "/75.jpg", "/60.jpg", "/131.jpg"]
+  },
+{
+    id: 4,
+    marca: "Toyota ",
+    modelo: "Rav 4",
+    año: 2022,
+    precio: "$13.490.000",
+    kilometraje: "46 mil kilómetros",
+    estado: "Se va andando",
+    airbag: "Recuperada de robo",
+    descripcion: "Seguro pagó 22 millones.",
+    nuevo: true,
+    imagenes: ["/100.jpg", "/61.jpg", "/110.jpg", "/112.jpg", "/25.jpg"]
+  },
+   {
+    id: 5,
+    marca: "Land ",
+    modelo: "Rover Discovery ",
+    año: 2013,
+    precio: "$9.990.000",
+    kilometraje: "200 mil kilómetros",
+    estado: "Se va andando",
+    airbag: "Activo airbag",
+    descripcion: "Seguro pagó 22 millones.",
+    nuevo: true,
+    imagenes: ["/67.jpg", "/66.jpg", "/7.jpg", "/23.jpg"]
+  },
+ {
+    id: 6,
+    marca: "Mazda ",
+    modelo: "3 Sport ",
+    año: 2015,
+    precio: "$5.990.000",
+    kilometraje: "130 mil kilómetros",
+    estado: "Se va andando",
+    airbag: "No activo airbag",
+    descripcion: "Seguro pagó 12 millones.",
+    nuevo: true,
+    imagenes: ["/62.jpg", "/43.jpg", "/44.jpg", "/16.jpg"]
+  },
+   {
+    id: 7,
+    marca: "Volkswagen ",
+    modelo: "Polo 1.0Turbo",
+    año: 2024,
+    precio: "$6.990.000",
+    kilometraje: "32 mil kilómetros",
+    estado: "Se va andando",
+    airbag: "Activo airbag",
+    descripcion: "Seguro pagó 15 millones.",
+    nuevo: true,
+    imagenes: ["/73.jpg", "/48.jpg", "/14.jpg", "/34.jpg"]
+  },
+  {
+    id: 8,
     marca: "Ford ",
     modelo: "Territory Titanium ",
     año: 2025,
@@ -28,11 +119,11 @@ export const cars: Car[] = [
     imagenes: ["/80.jpg", "/18.jpg", "/128.jpg", "/127.jpg", "/126.jpg"]
   },
   {
-    id: 2,
+    id: 9,
     marca: "Subaru ",
     modelo: "Impreza Wrx Limited ",
     año: 2019,
-    precio: "$15.990.000",
+    precio: "$14.990.000",
     kilometraje: "140 mil kilómetros",
     estado: "Se va andando",
     airbag: "No activo airbag",
@@ -41,37 +132,11 @@ export const cars: Car[] = [
     imagenes: ["/101.jpg", "/85.jpg", "/96.jpg", "/97.jpg", "/13.jpg"]
   },
 {
-    id: 3,
-    marca: "Lexus ",
-    modelo: "Is250 2.5 ",
-    año: 2016,
-    precio: "$13.490.000",
-    kilometraje: "113 MIL kilómetros",
-    estado: "Se va andando",
-    airbag: "No activo airbag",
-    descripcion: "Seguro pagó 21 millones.",
-    nuevo: true,
-    imagenes: ["/132.jpg", "/133.jpg", "/134.jpg", "/135.jpg", "/46.jpg"]
-  },
-{
-    id: 4,
-    marca: "volvo ",
-    modelo: "Ex30 E40",
-    año: 2026,
-    precio: "$14.990.000",
-    kilometraje: "7 mil kilómetros",
-    estado: "Se va andando",
-    airbag: "Activo airbag",
-    descripcion: "Seguro pagó 40 millones.",
-    nuevo: true,
-    imagenes: ["/150.jpg", "/68.jpg", "/4.jpg", "/5.jpg"]
-  },
- {
-    id: 5,
+    id: 10,
     marca: "Toyota ",
     modelo: "Corolla ",
     año: 2019,
-    precio: "$7.490.000",
+    precio: "$6.990.000",
     kilometraje: "93 mil kilómetros",
     estado: "Se va andando",
     airbag: "No activo airbag",
@@ -80,11 +145,11 @@ export const cars: Car[] = [
     imagenes: ["/91.jpg", "/53.jpg", "/55.jpg"]
   },
    {
-    id: 6,
+    id: 11,
     marca: "Suzuki ",
     modelo: "Baleno Glx",
     año: 2019,
-    precio: "$6.990.000",
+    precio: "$6.590.000",
     kilometraje: "70 mil kilómetros",
     estado: "Se va andando",
     airbag: "No activo airbag",
@@ -93,7 +158,7 @@ export const cars: Car[] = [
     imagenes: ["/56.jpg", "/57.jpg", "/36.jpg"]
   },
    {
-    id: 7,
+    id: 12,
     marca: "Renault ",
     modelo: "Duster",
     año: 2018,
@@ -106,11 +171,11 @@ export const cars: Car[] = [
     imagenes: ["/148.jpg", "/149.jpg", "/95.jpg"]
   },
    {
-    id: 8,
+    id: 13,
     marca: "Volkswagen ",
     modelo: "gol",
     año: 2018,
-    precio: "$3.490.000",
+    precio: "$2.990.000",
     kilometraje: "125 mil kilómetros",
     estado: "Se va andando",
     airbag: "No activo airbag",
@@ -119,11 +184,11 @@ export const cars: Car[] = [
     imagenes: ["/143.jpg", "/144.jpg", "/145.jpg"]
   },
    {
-    id: 9,
+    id: 14,
     marca: "Suzuki",
     modelo: "Baleno ",
     año: 2023,
-    precio: "$6.490.000",
+    precio: "$5.990.000",
     kilometraje: "24 mil kilómetros",
     estado: "Se va andando",
     airbag: "Activo airbag",
@@ -131,25 +196,12 @@ export const cars: Car[] = [
     nuevo: true,    
     imagenes: ["/11.jpg", "/129.jpg", "/130.jpg", "/64.jpg"]
   }, 
-  {
-    id: 10,
-    marca: "Jeep ",
-    modelo: "Compass Limited ",
-    año: 2010,
-    precio: "$3.490.000",
-    kilometraje: "137 mil kilómetros",
-    estado: "Se va andando",
-    airbag: "No activo airbag",
-    descripcion: "Seguro pagó 8 millones.",
-    nuevo: true,
-    imagenes: ["/67.jpg", "/66.jpg", "/7.jpg", "/23.jpg", "/131.jpg"]
-  },
-  {
-    id: 11,
+   {
+    id: 15,
     marca: "Mercedes ",
     modelo: "Benz X250D Power",
     año: 2019,
-    precio: "$13.490.000",
+    precio: "$12.990.000",
     kilometraje: "280 mil kilómetros",
     estado: "Se va andando",
     airbag: "No activo airbag",
@@ -158,11 +210,11 @@ export const cars: Car[] = [
     imagenes: ["/103.jpg", "/111.jpg", "/39.jpg", "/38.jpg", "/52.jpg"]
   },
   {
-    id: 12,
+    id: 16,
     marca: "Nissan ",
     modelo: "Kicks ",
     año: 2023,
-    precio: "$7.990.000",
+    precio: "$6.990.000",
     kilometraje: "27 mil kilómetros",
     estado: "Se va andando",
     airbag: "No activo airbag",
@@ -171,11 +223,11 @@ export const cars: Car[] = [
     imagenes: ["/65.jpg", "/37.jpg", "/114.jpg", "/136.jpg"]
   },
  {
-    id: 13,
+    id: 17,
     marca: "Toyota ",
     modelo: "Auris ",
     año: 2016,
-    precio: "$4.990.000",
+    precio: "$4.790.000",
     kilometraje: "210 mil kilómetros",
     estado: "Se va andando",
     airbag: "No activo airbag",
@@ -184,24 +236,11 @@ export const cars: Car[] = [
     imagenes: ["/104.jpg", "/105.jpg", "/106.jpg"]
   },
   {
-    id: 14,
-    marca: "Bmw",
-    modelo: "X1 SDrive Look M",
-    año: 2014,
-    precio: "$4.990.000",
-    kilometraje: "120 mil kilómetros",
-    estado: "Se va andando",
-    airbag: "Activo airbag",
-    descripcion: "Seguro pagó 13 millones.",
-    nuevo: true,
-    imagenes: ["/63.jpg", "/69.jpg", "/75.jpg", "/60.jpg"]
-  },
- {
-    id: 15,
+    id: 18,
     marca: "Honda ",
     modelo: "Wrv  ",
     año: 2022,
-    precio: "$6.990.000",
+    precio: "$5.990.000",
     kilometraje: "56 mil kilómetros",
     estado: "Se va andando",
     airbag: "No activo airbag",
@@ -210,11 +249,11 @@ export const cars: Car[] = [
     imagenes: ["/12.jpg", "/47.jpg", "/6.jpg", "/28.jpg"]
   },
     {
-    id: 16,
+    id: 19,
     marca: "Volkswagen ",
     modelo: "Gol ",
     año: 2022,
-    precio: "$3.990.000",
+    precio: "$3.490.000",
     kilometraje: "75 mil kilómetros",
     estado: "Se va andando",
     airbag: "Activo airbag",
@@ -223,7 +262,7 @@ export const cars: Car[] = [
     imagenes: ["/88.jpg", "/40.jpg", "/41.jpg", "/42.jpg"]
   },
     {
-    id: 17,
+    id: 20,
     marca: "Subaru ",
     modelo: "Xv 2.0R ",
     año: 2011,
@@ -235,25 +274,12 @@ export const cars: Car[] = [
     nuevo: true,
     imagenes: ["/26.jpg", "/74.jpg", "/59.jpg", "/30.jpg"]
   },
-    {
-    id: 18,
-    marca: "Chevrolet ",
-    modelo: "Captiva  ",
-    año: 2021,
-    precio: "$6.990.000",
-    kilometraje: "90 mil kilómetros",
-    estado: "Se va andando",
-    airbag: "Recuperada de robo",
-    descripcion: "Seguro pagó 13 millones.",
-    nuevo: true,
-    imagenes: ["/62.jpg", "/43.jpg", "/44.jpg", "/16.jpg", "/25.jpg"]
-  },
-    {
-    id: 19,
+   {
+    id: 21,
     marca: "Volvo ",
     modelo: "V40 T4 RDesign ",
     año: 2017,
-    precio: "$7.990.000",
+    precio: "$6.590.000",
     kilometraje: "100 mil kilómetros",
     estado: "Se va andando",
     airbag: "Activo airbag",
@@ -262,11 +288,11 @@ export const cars: Car[] = [
     imagenes: ["/Buggy4.jpg", "/Buggy3.jpg", "/Buggy2.jpg", "/Buggy1.jpg"]
   },
   {
-    id: 20,
+    id: 22,
     marca: "Nissan ",
     modelo: "Kicks  ",
     año: 2019,
-    precio: "$5.990.000",
+    precio: "$5.490.000",
     kilometraje: "110 mil kilómetros",
     estado: "Se va andando",
     airbag: "Activo airbag",
@@ -274,21 +300,8 @@ export const cars: Car[] = [
     nuevo: true,
     imagenes: ["/146.jpg", "/147.jpg", "/72.jpg", "/20.jpg"]
   },
- {
-    id: 21,
-    marca: "Chery   ",
-    modelo: "Tiggo 2 pro Max ",
-    año: 2026,
-    precio: "$4.990.000",
-    kilometraje: "14 mil kilómetros",
-    estado: "Se va andando",
-    airbag: "No activo airbag",
-    descripcion: "Seguro pagó 13 millones.",
-    nuevo: true,
-    imagenes: ["/73.jpg", "/48.jpg", "/14.jpg", "/34.jpg"]
-  },
-   {
-    id: 22,
+  {
+    id: 23,
     marca: "Haval ",
     modelo: "Dargo Deluxe ",
     año: 2023,
@@ -300,25 +313,12 @@ export const cars: Car[] = [
     nuevo: true,
     imagenes: ["/77.jpg", "/78.jpg", "/29.jpg", "/10.jpg", "/15.jpg"]
   },
-{
-    id: 23,
-    marca: "Volkswagen  ",
-    modelo: "Voyage  ",
-    año: 2018,
-    precio: "$3.690.000",
-    kilometraje: "120 mil kilómetros",
-    estado: "Se va andando",
-    airbag: "No activo airbag",
-    descripcion: "Seguro pagó 8 millones.",
-    nuevo: true,
-    imagenes: ["/100.jpg", "/61.jpg", "/110.jpg", "/112.jpg"]
-  },
-  {
+ {
     id: 24,
     marca: "Hyundai ",
     modelo: "Tucson ",
     año: 2018,
-    precio: "$7.490.000",
+    precio: "$6.990.000",
     kilometraje: "150 mil kilómetros",
     estado: "Se va andando",
     airbag: "Recuperada de robo",
