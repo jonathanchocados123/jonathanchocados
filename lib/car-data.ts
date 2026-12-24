@@ -38,7 +38,7 @@ export const cars: Car[] = [
     airbag: "No activo airbag",
     descripcion: "Seguro pagó 34 millones.",
     nuevo: true,
-    imagenes: ["/56.jpg", "/57.jpg", "/36.jpg"]
+    imagenes: ["/56.jpg", "/57.jpg", "/36.jpg", "/111.jpg", "/104.jpg"]
   },
    {
     id: 3,
